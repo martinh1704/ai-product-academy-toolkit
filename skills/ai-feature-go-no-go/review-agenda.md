@@ -20,6 +20,7 @@
 - Does the product respond appropriately to ambiguity, missing or conflicting context, and failures in retrieval/tools?
 - Could the system bluff or act when it should ask, refuse or defer?
 - Are we evaluating the full product stack, including tools and retrieval?
+- Do we meet the agreed P95 latency and cost-per-successful-task thresholds, and is any extra quality worth its extra cost and latency?
 - Which evidence or test would change our decision?
 
 ## Decision record

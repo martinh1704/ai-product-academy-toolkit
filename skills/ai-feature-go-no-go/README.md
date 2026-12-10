@@ -19,6 +19,7 @@ The "20 worst outputs" make hidden failure modes concrete, **not** statistically
 3. Use the [failure taxonomy](failure-taxonomy.md) to label the cases and [decision scorecard](launch-decision-scorecard.md) to record launch criteria, owner, guardrail, and decision.
 4. Optionally copy the [analysis prompt](go-no-go-prompt.md) into ChatGPT or Claude with sanitized cases.
 5. Walk through the [fictional meeting assistant example](example-meeting-assistant.md).
+6. See the [fictional latency and cost example](example-latency-cost-review.md) for P95 latency, cost per successful task and quality-versus-cost gates.
 
 **Want a summary generated from CSV?** Download this folder (or clone the repository) and run Python 3.9+:
 

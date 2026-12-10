@@ -13,6 +13,7 @@ Choose a **primary failure type** for CSV summaries; record secondary labels in 
 | Fairness / accessibility | Performs poorly for one language or access need | Segment tests and mitigations |
 | UX / uncertainty | Confident bluff rather than asking | Calibrated messaging and fallback |
 | Reliability / latency | Timeout or repeated action | Retry, deduplication and recovery |
+| Cost / efficiency | Retry loop or oversized context multiplies cost per task | Retry limits, routing, spend caps and alerts |
 
 ## Severity rubric (adapt before use)
 - **Critical**: Potentially severe, irreversible harm, security/privacy breach, or high-impact unauthorized action. **Escalate immediately.**
