@@ -1,6 +1,7 @@
 # Worked example: latency and cost gates (fictional)
 
 **Feature:** "Reply Drafter", which drafts replies to customer-support tickets. A support agent reviews and edits every draft before it is sent; nothing is sent automatically.
+
 **Decision owner:** Head of Support Product (fictional) · **Proposed rollout:** English and Spanish queues, 20% of agents first.
 
 Every number below is **invented for teaching**. It shows how the review works, not what any real model or product achieves. The template it follows is [decision-template.md](references/decision-template.md).

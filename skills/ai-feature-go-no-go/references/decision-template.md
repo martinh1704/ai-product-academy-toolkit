@@ -4,7 +4,9 @@ Feature/version | Scope | Date | Decision owner
 
 ## Recommendation
 GO / CONDITIONAL GO / LIMITED PILOT / NO-GO / INSUFFICIENT EVIDENCE
+
 Rationale, confidence and limitations. Human approval required.
+
 CONDITIONAL GO only for specific, bounded checks; a missing evidence category (safety, privacy, permissions, representative eval) means INSUFFICIENT EVIDENCE. An unresolved critical failure means NO-GO (or a pilot whose scope removes it), whatever the aggregate metrics.
 
 ## Evidence inventory
@@ -38,6 +40,7 @@ Use the same eval set and success definition for every row; mark missing cells U
 |---|---|---|---|---|---|---|---|
 
 Disposition: acceptable / verified guardrail / blocker / unknown.
+
 Unresolved critical = blocker.
 
 ## Next actions
@@ -46,4 +49,5 @@ Unresolved critical = blocker.
 
 ## Rollout and accountability
 Scope, oversight, monitoring metrics, stop/rollback triggers, rollback owner, residual risk, approvals and next review. Mark unknowns explicitly.
+
 Latency and cost monitoring: P95 latency alert threshold and action, cost ceiling / spend anomaly alert and action (throttle, route, roll back), and owner for each, or UNKNOWN.
