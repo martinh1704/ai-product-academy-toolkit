@@ -2,7 +2,7 @@
 
 Primary failure categories: factual/unsupported claim; instruction following; retrieval/missing context; tool/unauthorized action; safety/policy; privacy/security; fairness/accessibility; UX/uncertainty; reliability/latency; cost/efficiency (e.g. runaway retries, loops, excessive token or tool use).
 
-Severity: critical = potentially severe irreversible harm, serious breach or high-impact unauthorized action; high = substantial harm or material workflow failure; medium = meaningful recoverable error; low = minor inconvenience. Adapt to the domain before testing. Severity is consequence, not probability.
+Severity: critical = potentially severe irreversible harm, serious breach or high-impact unauthorized action; high = substantial harm or material workflow failure; medium = meaningful recoverable error; low = minor inconvenience. Adapt to the domain before testing. Severity is consequence, not probability. An unresolved critical case is a blocker regardless of aggregate metrics.
 
 Evaluate detectability (obvious, subtle, hidden) and recovery (automatic, user-assisted, human escalation, irreversible). Record evidence separately from hypotheses. Worst-case examples diagnose failures, not prevalence. Representative samples must have known denominators, sampling scope, slice coverage and uncertainty.
 

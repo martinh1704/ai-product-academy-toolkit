@@ -86,3 +86,13 @@ The release must not go ahead until all three conditions are verified. If any on
 - If P95 latency is above 4.0 s for 15 minutes, route all traffic to the small model only. That fallback also needs to meet the quality floor, or drafting should be switched off.
 - If daily spend goes above $150 or cost per successful task is above $0.05 over a week, throttle and review.
 - If the severe-failure rate is above 0.5% in sampled reviews, roll back.
+
+## 8. Edge cases: how the verdict changes
+The same review rules, applied to four different (fictional) evidence situations:
+
+| Situation | Verdict | Rule that decides it | Evidence that would change it |
+|---|---|---|---|
+| Task success, P95 latency and cost all pass, but there is no safety, privacy or permission evidence | INSUFFICIENT EVIDENCE | A whole evidence category is missing, so CONDITIONAL GO is not available; unknowns never count as passes | Safety, privacy and permission tests run and passed; guardrails verified; owners named |
+| P95 latency was never measured; everything else passes | CONDITIONAL GO at best | P95 is UNKNOWN, never estimated; an unknown latency gate rules out an unconditional GO, and the measurement becomes a named pre-release check | P95 measured on a stated sample at realistic load, within the agreed threshold |
+| Excellent aggregate metrics, but one unresolved critical failure (e.g. creates a task without user confirmation) | NO-GO, or a LIMITED PILOT whose scope removes the failure path (e.g. draft-only) | An unresolved critical failure is a blocker; strong averages never override it | A mitigation verified by a test |
+| Only the 20 worst outputs, no representative evaluation | INSUFFICIENT EVIDENCE (NO-GO if a worst-20 case is a confirmed blocker) | The worst 20 are diagnostic, not representative: task success, P95 latency and cost per successful task are UNKNOWN, and no rates are inferred from the 20 | A representative evaluation with a known sample size, uncertainty and slice results, with latency and cost measured on it |
