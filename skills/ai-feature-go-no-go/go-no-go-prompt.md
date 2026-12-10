@@ -23,6 +23,22 @@ verified mitigations, production monitoring, and rollback plan.
 If they are unavailable, explicitly mark prevalence and release
 readiness as unknown.
 
+Evaluate latency and cost against the agreed launch gates:
+- P95 response latency: end-to-end, user-perceived time within which
+  95% of requests complete (not the average), with sample size and load.
+- Cost per successful task: total cost of all attempts (including
+  retries and failed attempts) divided by the number of successful
+  tasks, not by the number of requests, with a dated pricing source.
+If more than one configuration was evaluated on the same eval set,
+compare quality versus cost: which meet every gate, which are worse on
+every dimension than another, and what each extra point of quality
+costs. Never recommend dropping below a quality, safety or fairness
+gate to save cost or latency.
+If P95 latency, cost per successful task, their thresholds or their
+inputs are missing, mark them UNKNOWN and state the evidence needed.
+Never estimate or invent them, and never treat UNKNOWN as a pass. An
+unknown or failed latency or cost gate rules out an unconditional go.
+
 Draft a table:
 Failure type | Evidence | Consequence | Guardrail / test | Owner |
 Proposed disposition: acceptable / acceptable with verified guardrail /
@@ -37,6 +53,10 @@ Cases:
 
 Representative eval evidence (optional, do not fabricate):
 [PASTE METRICS, SAMPLE SIZES, SEGMENT RESULTS AND UNCERTAINTY]
+
+Latency and cost evidence (optional, do not fabricate):
+[PASTE AGREED THRESHOLDS, P95 LATENCY, COST PER SUCCESSFUL TASK,
+CONFIGURATIONS COMPARED, MEASUREMENT CONDITIONS AND PRICING DATE]
 ```
 
 For independent review, involve human evaluators and domain/privacy/security reviewers. An LLM analyzing its own failures can miss problems.

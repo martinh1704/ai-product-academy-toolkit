@@ -83,7 +83,7 @@ The release must not go ahead until all three conditions are verified. If any on
 | 5 | Larger Spanish sample | n ≥ 500, success ≥ 85% | Evals lead |
 
 **Monitoring after launch:**
-- If P95 latency is above 4.0 s for 15 minutes, route all traffic to the small model only. That fallback also needs to meet the quality floor, or drafting should be switched off.
+- If P95 latency is above 4.0 s for 15 minutes, switch drafting off and show the "no draft" fallback (agents write replies as they do today), then alert Engineering. Do **not** fall back to Configuration B (small model only): it fails the quality and severe-failure minimums, so it is not a viable fallback.
 - If daily spend goes above $150 or cost per successful task is above $0.05 over a week, throttle and review.
 - If the severe-failure rate is above 0.5% in sampled reviews, roll back.
 
